@@ -21,7 +21,7 @@ Not all clues matter same. Friends might be super important, while sunshine is a
 Sunshine = 2 points
 Friends outside = 5 points
 bias = -4
-You also have a grumpy mood rule (the **bias**)—say, you need **at least 4 points** 
+You also have a grumpy mood rule (the bias)—say, you need at least 4 points
 before you put your shoes on.
 
 #### Formula
