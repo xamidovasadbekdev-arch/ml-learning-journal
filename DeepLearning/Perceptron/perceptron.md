@@ -1,6 +1,6 @@
 # Perceptron
 
-image.png
+<img width="631" height="190" alt="image" src="https://github.com/user-attachments/assets/3356bc7c-d312-4b5b-9bc2-467143e46597" />
 
 ```python
 Perceptron is  like a little robot decision-maker that only knows to say "YES"(1) or 
@@ -145,7 +145,8 @@ Perceptron is weak when data is non-linear in where **XOR** comes here.
 
 It is a logical operation that returns `1` when the two inputs are **different**, and `0` when they are the same.
 
-image.png
+<img width="1834" height="1234" alt="image" src="https://github.com/user-attachments/assets/17950a85-f5ed-44af-a8f7-6d92c18ae084" />
+
 
 A single straight line cannot separate the two classes correctly.
 
@@ -179,7 +180,8 @@ Because the "Yes" kids are standing on opposite corners, one straight line can n
 
 **How the MLP Team Solves It**
 
-image.png
+<img width="711" height="294" alt="image" src="https://github.com/user-attachments/assets/e4a77930-aa3e-4f6a-a893-4e559055b8a6" />
+
 
 Instead of one guard, an MLP hires a **team of three guards** split into two layers:
 
