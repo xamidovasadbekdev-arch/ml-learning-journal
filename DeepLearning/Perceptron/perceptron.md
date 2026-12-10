@@ -190,16 +190,16 @@ Instead of one guard, an MLP hires a **team of three guards** split into two lay
 You put two guards at the front door. Each guard only has to draw **one easy straight line**:
 
 **Guard 1 (The "At Least One" Scout):** Checks if *at least one* friend brought snacks (this is just an **OR** gate).
-    - (0, 0) -> Says **NO (0)**
-    - (1, 0) -> Says **YES (1)**
-    - (0, 1) -> Says **YES (1)**
-    - (1, 1) -> Says **YES (1)**
+- (0, 0) -> Says **NO (0)**
+- (0, 1) -> Says **YES (1)**
+- (1, 0) -> Says **YES (1)**
+- (1, 1) -> Says **YES (1)**
 
 **Guard 2 (The "Not Both" Scout):** Checks that they *didn't both* bring snacks (this is a **NAND** gate).
-    - (0, 0) -> Says **YES (1)**
-    - (1, 0) -> Says **YES (1)**
-    - (0, 1) -> Says **YES (1)**
-    - (1, 1) -> Says **NO (0)**
+- (0, 0) -> Says **YES (1)**
+- (1, 0) -> Says **YES (1)**
+- (0, 1) -> Says **YES (1)**
+- (1, 1) -> Says **NO (0)**
 
 **Step 2: The Output Layer (The Boss Guard)**
 
